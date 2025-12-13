@@ -38,7 +38,7 @@ model = FastVisionModel.get_peft_model(
 )
 
 # Data Prep
-train_dataset = load_dataset("wyzxxywl/ad-agent-train", token=HF_TOKEN, split="train")
+train_dataset = load_dataset("your_repo_id", token=HF_TOKEN, split="train")
 train_dataset = train_dataset.map(
     lambda example: {
         "prompt": tokenizer.apply_chat_template(
